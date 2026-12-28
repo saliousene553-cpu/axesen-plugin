@@ -15,7 +15,7 @@ AXESEN réunit deux méthodes d'AXESEN Design, studio de design à Dakar, pour l
 
 ## Ce que fait le plugin
 
-Le plugin contient seulement des instructions en texte. Il ne lance aucun programme, ne contient ni hook ni serveur MCP, et n'envoie ni ne collecte aucune donnée. Pendant un projet, Claude peut écrire du code et, si vous l'acceptez, installer des outils comme Blender pour Python (`bpy`) avec vos propres autorisations.
+Le plugin contient uniquement des instructions en texte. Il ne contient aucun programme, et n'envoie ni ne collecte aucune donnée. Pendant un projet, Claude peut écrire du code pour vous, avec les autorisations que vous lui donnez. Le décor photoréaliste du configurateur 3D demande le logiciel Blender : si vous ne l'avez pas, Claude vous le dit et reste sur la 3D en direct dans le navigateur.
 
 ## Limites
 
@@ -23,7 +23,7 @@ Le résultat dépend des photos et des informations fournies. Testez toujours su
 
 ## In English
 
-AXESEN provides two French-language skills by AXESEN Design: one to design, improve and ship immersive showcase websites for craftspeople and local shops, and one to build realistic 3D product configurators with synchronized model, material and color choices. Text instructions only: no scripts, hooks, servers or data collection.
+AXESEN provides two French-language skills by AXESEN Design: one to design, improve and ship immersive showcase websites for craftspeople and local shops, and one to build realistic 3D product configurators with synchronized model, material and color choices. Text instructions only: the plugin contains no program and collects no data. The photorealistic scene needs Blender, which you provide; without it, Claude keeps to live 3D in the browser.
 
 ## Aide
 

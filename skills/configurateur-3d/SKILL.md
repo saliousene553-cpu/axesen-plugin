@@ -67,14 +67,14 @@ Réglages de base :
 
 ## 4. Décor témoin photoréaliste
 
-Blender en Python (`pip install bpy`, version de Python imposée par le paquet), moteur Cycles, CPU possible.
+Avec Blender et son moteur Cycles, même sans carte graphique. Vérifier d'abord que Blender est disponible. Sinon, le dire à l'utilisateur, lui laisser le choix de l'ajouter lui-même, et rester sur le studio en direct (partie 3) en attendant.
 
-1. Exporter chaque volume depuis le code Three.js en `.obj`, **un fichier par matière**, avec UV et matrices appliquées (instances comprises).
+1. Exporter chaque volume depuis le code Three.js en `.obj`, **un fichier par matière**, avec coordonnées de texture et matrices appliquées (instances comprises).
 2. Monter une pièce unique : même caméra, même lumière pour tous les modèles.
 3. Rendre le revêtement en **gris neutre `#898989`** (0,25 en linéaire), une image par matière, plus un **masque** noir et blanc du revêtement.
 4. Réglages éprouvés : 1440 × 900, 32 échantillons, OpenImageDenoise, échantillonnage adaptatif 0,04, 6 rebonds, vue AgX « Medium High Contrast ». Masque : vue Raw, émission blanche ou noire, sans débruitage.
 5. Tester d'abord **une** image en petit, corriger lumière et échelle, puis lancer la série. Sept modèles à cinq images ont pris plus de 30 minutes sur CPU.
-6. Encoder en WebP : qualité 84 pour les photos, 60 pour les masques. Nommer `{forme3D}-{matiere}.webp` et `{forme3D}-masque.webp`.
+6. Encoder en WebP : qualité 84 pour les photos, 60 pour les masques. Nommer chaque image par sa forme 3D puis sa matière, et chaque masque par sa forme 3D puis « masque ».
 
 Intérêt : matières × modèles images à calculer, au lieu de matières × modèles × couleurs. Une nouvelle couleur ne demande aucun calcul.
 
@@ -131,4 +131,4 @@ export function teindre(photo:Uint8ClampedArray,masque:Uint8ClampedArray,table:F
 - [ ] poids total des images mesuré, chargées à la demande
 - [ ] fluidité sur vrai téléphone, sinon le dire
 - [ ] images de synthèse jamais présentées comme des réalisations du client
-- [ ] scripts et modèles sources rangés avec le projet pour refaire une image
+- [ ] fichiers sources et modèles rangés avec le projet pour refaire une image
