@@ -1,7 +1,7 @@
 {
   "name": "axesen",
   "displayName": "AXESEN",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "AXESEN : méthodes pour créer ou améliorer le site vitrine immersif d'un artisan ou commerce, et pour construire un configurateur 3D de produit réaliste.",
   "author": { "name": "AXESEN Design" },
   "license": "MIT",
